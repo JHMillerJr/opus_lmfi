@@ -23,7 +23,7 @@ import generate
 import params
 import modules.error as error
 import modules.parse as parse
-import modules.geometry as geometry
+import modules.astrometry.geometry as geometry
 from modules.units import u; u = u()
 
 #> directory path
@@ -803,7 +803,7 @@ def recalObs(folder):
     
     #> imports
     import re
-    sys.path.insert(1, 'C:/Users/mille/Desktop/Research/+projects/opus/modules/')
+    sys.path.insert(1, 'C:/Users/mille/Desktop/Research/+projects/opus/modules/astrometry/')
     import geometry
     import lensing
     from natsort import natsorted
@@ -953,7 +953,7 @@ def w_comp(folder):
     #> imports
     import re
     from natsort import natsorted
-    import modules.metric as metric
+    import modules.comparisons.metric as metric
     
     #> getting new_obseravables.npy files from requested folder
     files = glob.glob(folder+'/*_new_observables.npy')
